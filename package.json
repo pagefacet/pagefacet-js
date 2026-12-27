@@ -1,0 +1,52 @@
+{
+  "name": "pagefacet",
+  "version": "0.1.0",
+  "description": "Official zero-dependency native fetch TypeScript & JavaScript SDK for PageFacet — Website Screenshot, Clean Markdown, ComputedDesign Tokens & Site Diagnostics API.",
+  "keywords": [
+    "pagefacet",
+    "screenshot-api",
+    "url-to-markdown",
+    "design-tokens",
+    "web-rendering",
+    "site-check",
+    "ai-agents",
+    "x402",
+    "mcp",
+    "typescript",
+    "sdk"
+  ],
+  "license": "MIT",
+  "homepage": "https://pagefacet.dev/docs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pagefacet/pagefacet-js.git"
+  },
+  "bugs": "https://github.com/pagefacet/pagefacet-js/issues",
+  "author": "PageFacet <support@pagefacet.dev> (https://pagefacet.dev)",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test tests/client.test.mjs",
+    "prepublishOnly": "npm run typecheck && npm run test"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
