@@ -1,4 +1,4 @@
-import { PageFacetError, PageFacetJobAcceptedError } from './errors.js'
+import { PageFacetError, PageFacetJobAcceptedError } from './errors.ts'
 import type {
   AccountResponse,
   JobStatusResponse,
@@ -10,7 +10,7 @@ import type {
   SiteCheckResponse,
   SiteDossierRequest,
   SiteDossierResponse,
-} from './types.js'
+} from './types.ts'
 
 export const DEFAULT_BASE_URL = 'https://api.pagefacet.dev'
 export const VERSION = '0.1.0'

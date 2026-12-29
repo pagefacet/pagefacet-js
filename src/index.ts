@@ -1,6 +1,6 @@
-export { DEFAULT_BASE_URL, PageFacetClient, VERSION } from './client.js'
-export type { PageFacetClientOptions } from './client.js'
-export { PageFacetError, PageFacetJobAcceptedError } from './errors.js'
+export { DEFAULT_BASE_URL, PageFacetClient, VERSION } from './client.ts'
+export type { PageFacetClientOptions } from './client.ts'
+export { PageFacetError, PageFacetJobAcceptedError } from './errors.ts'
 export type {
   AccountResponse,
   ComputedDesign,
@@ -23,4 +23,4 @@ export type {
   SiteDossierResponse,
   StealthMode,
   Viewport,
-} from './types.js'
+} from './types.ts'
